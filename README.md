@@ -12,7 +12,11 @@
 
 <p align="center"><strong>Solutions Architect</strong> · Cloud-Native Systems · Enterprise AI · Strategic Foresight</p>
 
-I am a **Solutions Architect actively exploring international relocation and migration opportunities**. I am open to a suitable job offer with visa or relocation support and willing to move for the right team, problem, and long-term opportunity. Over **5+ years**, I've worked from discovery and systems modeling through Python services, enterprise integrations, Kubernetes deployments, and production AI automation. I turn business goals and constraints into architecture that teams can build, operate, and evolve.
+<p align="center"><strong>Actively seeking opportunities · Target relocation: Türkiye · Open to international offers</strong></p>
+
+**Relocation is a firm priority for me, and I am actively looking for my next international role.** I am targeting **Türkiye** and welcome opportunities in other countries with visa sponsorship or relocation support. I am ready to discuss relocation plans with employers and move forward with a suitable job offer. For opportunities or recruiter enquiries, please [contact me directly](mailto:ali.mansouri1998@gmail.com).
+
+I am a **Solutions Architect** with **5+ years** of experience spanning discovery and systems modeling, Python services, enterprise integrations, Kubernetes deployments, and production AI automation. I turn business goals and constraints into architecture that teams can build, operate, and evolve.
 
 My PhD work in **Futures Studies** adds a longer horizon to those decisions. I study technology megatrends, uncertainty, and the forces shaping future organizations, then use scenario thinking to test architectural choices before they become expensive commitments. The goal is practical: build for today's constraints while keeping tomorrow's options open.
 
@@ -129,6 +133,6 @@ More on [Google Scholar](https://scholar.google.com/citations?user=eM8iwwkAAAAJ&
   <img src="assets/contribution-snake.svg" width="100%" alt="Animated snake moving through Ali's GitHub contributions" />
 </p>
 
-<p align="center"><strong>Open to international relocation for the right job offer</strong> · Remote collaboration welcome · <a href="https://ali-m07.github.io/resume/">Full résumé</a> · <a href="mailto:ali.mansouri1998@gmail.com">Get in touch</a></p>
+<p align="center"><strong>Actively seeking a Solutions Architect role · Target relocation: Türkiye</strong> · Open to international relocation and remote roles · <a href="https://ali-m07.github.io/resume/">Full résumé</a> · <a href="mailto:ali.mansouri1998@gmail.com">Contact me about an opportunity</a></p>
 
 <p align="center"><sub>Signals → scenarios → architecture → systems that adapt.</sub></p>
