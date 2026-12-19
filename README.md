@@ -14,6 +14,8 @@
 
 <p align="center"><strong>Location: Türkiye · Actively seeking opportunities · Open to international offers</strong></p>
 
+<p align="center"><a href="https://gist.github.com/ali-m07/1f9a5f09b3aee750af767914b3872075"><strong>Hiring a Solutions Architect? Read and share my job search post</strong></a></p>
+
 **I am actively seeking my next Solutions Architect role.** I welcome opportunities in **Türkiye**, international remote roles, and offers in other countries with visa sponsorship or relocation support. Relocation remains a firm priority, and I am ready to discuss next steps with employers for a suitable job offer. For opportunities or recruiter enquiries, please [contact me directly](mailto:ali.mansouri1998@gmail.com).
 
 I am a **Solutions Architect** with **5+ years** of experience spanning discovery and systems modeling, Python services, enterprise integrations, Kubernetes deployments, and production AI automation. I turn business goals and constraints into architecture that teams can build, operate, and evolve.
@@ -39,7 +41,16 @@ flowchart LR
     F -->|Rejected| G[Record rejection]
 ```
 
-I would use the document ID and revision as a unique key so a retry cannot create a second ticket. To check whether automation actually saves time, I would track review minutes per document alongside the share of automatically routed documents that people later correct.
+**What if the ticketing service creates a ticket but the response times out?**
+
+| Event | Expected behavior |
+|---|---|
+| An approved invoice reaches the routing worker | The worker sends the key `invoice-42:v3` with the request. |
+| The service creates ticket `FIN-814`, but the worker times out | The worker retries with the same key. |
+| The service receives the retry | It returns `FIN-814` using the key it stored atomically with the ticket. |
+| A corrected invoice arrives as revision 4 | The worker sends it through review again before using `invoice-42:v4`. |
+
+This depends on the ticketing service enforcing unique keys. If it cannot, I would check for an existing ticket by external reference and flag uncertain outcomes for review before retrying.
 
 ## What I build
 
