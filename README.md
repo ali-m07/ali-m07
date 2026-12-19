@@ -28,6 +28,8 @@ My PhD work in **Futures Studies** adds a longer horizon to those decisions. I s
 
 ## Architecture example · Document triage with human review
 
+[Try my Enterprise AI Architecture demo](https://github.com/ali-m07/enterprise-ai-architecture) · A Python API that retrieves handbook policies, checks quotes in AI drafts and flags ambiguous requests for review. Includes Docker and Kubernetes deployment files.
+
 How should a document pipeline behave when a model suggests a destination but cannot cite supporting evidence? In this reference design, the model proposes a route and a separate policy check decides whether to use it.
 
 ```mermaid
