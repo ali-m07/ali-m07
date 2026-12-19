@@ -24,12 +24,22 @@ My PhD work in **Futures Studies** adds a longer horizon to those decisions. I s
   <img src="assets/future-map.svg" width="100%" alt="My approach: observe signals, model scenarios, and build adaptable systems" />
 </p>
 
-```python
-def my_approach(signal, constraint):
-    problem = find_root_cause(signal)
-    architecture = design_for_change(problem, constraint)
-    return ship_observe_improve(architecture)
+## Architecture example · Document triage with human review
+
+How should a document pipeline behave when a model suggests a destination but cannot cite supporting evidence? In this reference design, the model proposes a route and a separate policy check decides whether to use it.
+
+```mermaid
+flowchart LR
+    A[Document] --> B[Retrieve permitted sources]
+    B --> C[Propose route and cite evidence]
+    C --> D{Evidence valid and route allowed?}
+    D -->|Yes| E[Route once]
+    D -->|No or uncertain| F[Human review]
+    F -->|Approved or corrected| E
+    F -->|Rejected| G[Record rejection]
 ```
+
+I would use the document ID and revision as a unique key so a retry cannot create a second ticket. To check whether automation actually saves time, I would track review minutes per document alongside the share of automatically routed documents that people later correct.
 
 ## What I build
 
